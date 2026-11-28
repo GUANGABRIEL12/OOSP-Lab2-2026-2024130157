@@ -82,4 +82,30 @@ public class L2024130157_13_Test {
         new Solution().sortColors(nums);
         assertArrayEquals(new int[]{1}, nums);
     }
+    // 测试目的：验证只含0和2（缺少1）的情况
+    // 测试用例：{2, 0, 2, 0} -> {0, 0, 2, 2}
+    @Test
+    public void testOnlyZerosAndTwos() {
+        int[] nums = {2, 0, 2, 0};
+        new Solution().sortColors(nums);
+        assertArrayEquals(new int[]{0, 0, 2, 2}, nums);
+    }
+
+    // 测试目的：验证只含1和2（缺少0）的情况
+    // 测试用例：{1, 2, 1, 2} -> {1, 1, 2, 2}
+    @Test
+    public void testOnlyOnesAndTwos() {
+        int[] nums = {1, 2, 1, 2};
+        new Solution().sortColors(nums);
+        assertArrayEquals(new int[]{1, 1, 2, 2}, nums);
+    }
+
+    // 测试目的：验证只含0和1（缺少2）的情况
+    // 测试用例：{1, 0, 1, 0} -> {0, 0, 1, 1}
+    @Test
+    public void testOnlyZerosAndOnes() {
+        int[] nums = {1, 0, 1, 0};
+        new Solution().sortColors(nums);
+        assertArrayEquals(new int[]{0, 0, 1, 1}, nums);
+    }
 }
